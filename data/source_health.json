@@ -2,40 +2,39 @@
  "UGC FHEI list": {
   "ok": true,
   "items": 10,
-  "at": "2026-11-29T07:38:50+00:00",
-  "last_ok": "2026-11-29T07:38:50+00:00",
-  "secs": 1.1
+  "at": "2026-11-29T20:39:25+00:00",
+  "last_ok": "2026-11-29T20:39:25+00:00",
+  "secs": 1.5
  },
  "Google News RSS": {
   "ok": true,
-  "items": 143,
-  "at": "2026-11-29T07:38:50+00:00",
-  "last_ok": "2026-11-29T07:38:50+00:00",
-  "secs": 2.9
+  "items": 141,
+  "at": "2026-11-29T20:39:25+00:00",
+  "last_ok": "2026-11-29T20:39:25+00:00",
+  "secs": 2.8
  },
  "GDELT": {
-  "ok": true,
-  "items": 6,
-  "at": "2026-11-29T07:38:50+00:00",
-  "last_ok": "2026-11-29T07:38:50+00:00",
-  "secs": 79.6
+  "ok": false,
+  "error": "ConnectionError: GDELT: query 1 gave no data",
+  "at": "2026-11-29T20:39:25+00:00",
+  "last_ok": "2026-11-29T07:38:50+00:00"
  },
  "Trade & gov RSS partial": {
   "ok": true,
-  "failed_feeds": 3,
+  "failed_feeds": 2,
   "of": 4,
-  "at": "2026-11-29T07:38:50+00:00"
+  "at": "2026-11-29T20:39:25+00:00"
  },
  "Trade & gov RSS": {
   "ok": true,
-  "items": 20,
-  "at": "2026-11-29T07:38:50+00:00",
-  "last_ok": "2026-11-29T07:38:50+00:00",
-  "secs": 3.3
+  "items": 30,
+  "at": "2026-11-29T20:39:25+00:00",
+  "last_ok": "2026-11-29T20:39:25+00:00",
+  "secs": 3.4
  },
  "_summary": {
-  "last_run": "2026-11-29T07:38:50+00:00",
-  "raw_items": 169,
-  "new_relevant_items": 0
+  "last_run": "2026-11-29T20:39:25+00:00",
+  "raw_items": 171,
+  "new_relevant_items": 1
  }
 }
