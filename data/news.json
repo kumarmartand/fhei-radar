@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-01T02:28:47+00:00",
+ "fetched": "2026-12-02T02:55:17+00:00",
  "items": [
   {
    "title": "A University of Connecticut student collected about 10 pounds of uneaten campus food, turning dining hall - The Times of India",
@@ -402,6 +402,34 @@
     "General"
    ],
    "first_seen": "2026-11-19T20:45:12+00:00"
+  },
+  {
+   "title": "UGC lists 32 Fake Universities in India: Check the state wise list before taking admission - Education Times",
+   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQcG41dWhHZ2dxeGJhRE9OaTgtcFNrUS05XzJHMWhyTm4zdXdIaS1pWmxDZXpPOTdHSURYczNIcy1nVUtJd0FLRnZ0elVKMThIV3ZlOXZtR1N5S1hZVHpKUlBreE1ETzBnZENHUnFDdjZuSks4Zlp1Rzg4MWVoVk9fRTNUWmg3TkNPMlRKU05XYzVTQ2x3OEdMd1dKTkU0RVRZbVJtNFpidmRUcERXdlhldG1TaXNLZkkwUmlmVWxpbVVTVzJSOWlBSjZJeVdOTnNuOWRnc2xxa0pVUEN6NG9LcE1YR2NaNFFqMGVJ?oc=5",
+   "source": "Education Times",
+   "published": "2026-11-19T08:00:00+00:00",
+   "summary": "UGC lists 32 Fake Universities in India: Check the state wise list before taking admission Education Times",
+   "institutions": [],
+   "matched_in": {},
+   "confidence": "sector",
+   "events": [
+    "General"
+   ],
+   "first_seen": "2026-12-02T02:55:17+00:00"
+  },
+  {
+   "title": "HID Announces First Campus Hackathon in India - Electronics For You BUSINESS",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQTS0taEplM1Fsbmc3aFgyWG9TNTR2ck1WTi1ZVXU0YzVMNzlhcGdxSVozaFZ2dTN3UDNMZ195WXRJbExEQ2E4T3dMT1piX19aM282aTdPU1VHTlJMMm1Edlo5MzlEd015bUt4UGd2QTV3dXlSREM2QjRjRTB5ZFZfWEZOQk1sT1BqdUZsNUxmRkpDVWhHR29zX3V3?oc=5",
+   "source": "Electronics For You BUSINESS",
+   "published": "2026-11-19T08:00:00+00:00",
+   "summary": "HID Announces First Campus Hackathon in India Electronics For You BUSINESS",
+   "institutions": [],
+   "matched_in": {},
+   "confidence": "sector",
+   "events": [
+    "General"
+   ],
+   "first_seen": "2026-12-02T02:55:17+00:00"
   },
   {
    "title": "India Invites Singaporean Universities to Establish Campuses in the Country - APAC Media",
