@@ -1,6 +1,38 @@
 {
- "fetched": "2026-12-03T07:43:02+00:00",
+ "fetched": "2026-12-04T08:00:23+00:00",
  "items": [
+  {
+   "title": "UK universities see long-term potential in India campuses, say impact matters more than enrolment - Dinamalar",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNNXNUYzRLT29McXhwaWlPRGVwajI4bkJnTVpTelFuNjZHUHVWRDBlVzAySmRuS0xzbWlGZ0ZVaXFxTF81UG9zVXBNV3RNWWhBdFhEN1U0NFIzZWlrLVJDTTFrNXhtQ0JIZkZiMWJaNldKTC1maDBrYUVkTzFyRjF6ZXNHVHVRSUl0WmlnVEZmMmRtUHROSUFUZGVJWEdWb2RMWHlOa2xLTkVDSmhvWWJIdjRHWjgwc3F1cEUxNDVhM1VVRVkyRTNWcW5tWTQwY2JkTUVWRV9OLVFpY0cwSERtM1BQV056QzQ?oc=5",
+   "source": "Dinamalar",
+   "published": "2026-12-03T17:00:56+00:00",
+   "summary": "UK universities see long-term potential in India campuses, say impact matters more than enrolment Dinamalar",
+   "institutions": [],
+   "matched_in": {},
+   "confidence": "sector",
+   "events": [
+    "General"
+   ],
+   "first_seen": "2026-12-04T08:00:23+00:00"
+  },
+  {
+   "title": "University of Southampton in Delhi? UK colleges plan Asian campus network, eyeing India as research, innovation hub - The Week",
+   "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxORkI2TURQd1FRVlkzdDdnZHBlX1pKNU1WZHlMbmxpeFQ0N2pET1lFc3ctLWRKNjFGVWgyU2VGUlc4TWdHNDVMRHhIc0V4NEo5RTQ2dTdtanpPQzRIdmFrS3NFZ2t2bFVNSmVOMmxoM3hTdzhLV2RBS2I4RHVUWDI2LTRDUEtLRmpVTTh1N293Nk5xZzM4NVVxV2R5d2I1dlkzV2YwYVIxM0V4UjJOTVBjUEVHY0JHYlJoRHBfNWh6WS1DZGd4a3JkRzktWG1fOXkxaVlEMXI3bHJEZDJVOUN3Qy1BTm5iMGxob244dzRxdHhKY3hURzhMM1lENTN4aWJUenfSAYcCQVVfeXFMUG5vWjVfVmtPc0NRLS1ZY1FtUE1KWExyNFdRZVBpeC1WQkh4U1lfYURMZXN0WFVhemJqdHJLV1lUSS10RnpHR3dvdzhRLXphN1JlRElOd1ozSG9ZbGJWaDlNQm1CMEs5dzgxZGo3SjB0VWJHdFFNeTM2MlRNTF9iRzY5SXA3SVBvQzVlcmtiR202eTk1UERCcFBvYlkzaWVVNDNyMmhDREtFNUdsU0l1cUQxanVXeXJJNHNTVXUwRW4yaU52MVV0UGhRZHMyNnhiS2JZTnhncVVsRTE5d0Qwekg5NGExLU1iM21QNE9JMm9oU0JETHRKbWE5U29uVmw4akpMNno3elU?oc=5",
+   "source": "The Week",
+   "published": "2026-12-03T06:53:00+00:00",
+   "summary": "University of Southampton in Delhi? UK colleges plan Asian campus network, eyeing India as research, innovation hub The Week",
+   "institutions": [
+    "university-of-southampton"
+   ],
+   "matched_in": {
+    "university-of-southampton": "headline"
+   },
+   "confidence": "high",
+   "events": [
+    "General"
+   ],
+   "first_seen": "2026-12-04T08:00:23+00:00"
+  },
   {
    "title": "Telangana to sign MoUs with UK, NZ universities for campuses; Offshore campus policy set for Invest Telangana Summit - Education Times",
    "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPU3VCMnpfZDZPWG9qbWZJTkpyQWpDUlEwUHBmNWFKd3FmZWNrMWNoM0dXTjRhUFduVDliYm1TRnhLdmVyaV9pcUI2MTlyOUZkWWlWd2FIQmFqR1puX2Z5OGJFaTRFdW5EX2Jqck85Q3ZYVDlFa1RlaFVFTmctcnlJdmwxc1pRbjhCRWlLU09XcmY4NGRTR0JRVE9qdUdkVkxncWFNUG5yZjBrM05pNGdLck9VWXozMHFjUVJmZTBHUXlSd3h0Z0VnZm9wY0ZibmtRZTJ6VGF6cllWSVp4T0k4WUpxMjZUX0k0bVJ3YXRGR3FVM0NiSnlQWU1OMHN2Zm1SZHpPSy1DdTV5emV3?oc=5",
@@ -17,6 +49,20 @@
    "first_seen": "2026-12-03T07:43:02+00:00"
   },
   {
+   "title": "India clears campuses of three leading foreign universities under NEP 2020 - DD News",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQQzVLU3c2d1N4UlQtbER4am1OZUVCSWc3RlZISTREQndodGhMbHVsNFRCYnk4eWNKMmFGdGZmMmFHMnpzT2N2VU5yNGlpZ1RVVXRZVUZvRGVVekpLS2FPeUZVWEJwRmg4T3BlUzlZdjBSTDlPdHhabUlHcFd5TGpvWUZyNzlYUDRZOVpETWR2UEhyWnJ4elp1MHB0NFgwNGlSN0E?oc=5",
+   "source": "DD News",
+   "published": "2026-12-02T18:55:06+00:00",
+   "summary": "India clears campuses of three leading foreign universities under NEP 2020 DD News",
+   "institutions": [],
+   "matched_in": {},
+   "confidence": "sector",
+   "events": [
+    "General"
+   ],
+   "first_seen": "2026-12-04T08:00:23+00:00"
+  },
+  {
    "title": "‘Here for long run’, ‘impact matters’: Academic leaders of 2 UK universities on India campuses - ThePrint",
    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOeWRtYzY5NlBfQUNBLWZDTFRYTFZSd1ZnbVplVGYxSkFLT3pNWm1TYjg0cnJnN0hscWVNVGZxdlVlUlBMeHpLS2ltSG5IazdHVjhHODBEb3Naa3Y2dDZkbXJxWnBzVXVaMVRLd0NScnZ1SHdFdG5nNUdUX0Z3cHRybnZQUjhkRlA3N0cyekNvY0xHRWJEOU9QaWtDVXo5UDNXYlliZmFPZmt3eEloOVdsZDRVZllxdmVnRkNqc1hXcEfSAcYBQVVfeXFMT0FxWlV4VnpVWGJOdlNmVms4SkxtUTg3b2RfM0oxaEcyVW5XSW9FSzUxRVh6Nmlmd0RqenRHN0gteFJSeUszejBLMHVjZHJBUHpjaXBiTzF3ME9FRDJUczdVNzhCMWlTUC1JTHRDN2l5d3NiQ3ZJeWVYb29XYmJnUVhrNDVvN0daUFVKQk9zX2s3YjlQZ3FHVTNzOFF4RWlRRXdHYnFuQk9oNVl1Y0o1WVJCc1JZRDQyTmsydlRNd1dSVnFUN1BR?oc=5",
    "source": "ThePrint",
@@ -29,6 +75,20 @@
     "General"
    ],
    "first_seen": "2026-12-03T07:43:02+00:00"
+  },
+  {
+   "title": "State authority cannot override foreign degree equivalence certificate issued by UGC for engineering course under VTU, says Karnataka High Court - The Hindu",
+   "url": "https://news.google.com/rss/articles/CBMitwJBVV95cUxOTDZuWGlvS1ZJdXBPOUZoQWN2ZV9Zd2I5MjhZbGxoYXdSUHZ1cnkzM3VJMlpPdlZMYlc5dDlndDdOdERzU2Z5ZWRfMTNoQU9WNVByOWVUQkx2QU81X1p3SkJKVXpuV2JlZ01rNzl5dmYtZjctcG9qVlVnNTM5d1MyOHE2ZkdKTkRLNHBfdUpJb1lLOGFOYlc2ZlZ6TGRRNG9BMC1UVUFfMUxqXzJuYS03emdBVkhwR2Y3X0xFX2txX1NVUjh5Z2QtOGlrTTVVRE14Tjlrb3c5d19VZjV0ZkpPT3VqTGxpZ1RaaVd2eXZQVWFSUjM3WU1GNEc5SW9sa2Zfb0h6SVpuV1ZRdTJDM1BfazNkWnpLc0x4VHFqb0Y4elVXZ1Y5RTdJRXpMS28tWTBJQ3FtWDZjUdIBvgJBVV95cUxNTjVRVnhaZUJjeHJJclN0U3BGWmhrTEVnYWkyeGIzNHBHMTJUNWxHZU84d2hGaW04VlVoVF9jVGdKUVI0QnVzaTIzU0xNdS13RllCMmJDMTlIcHl3SVF3OTVpZ3VGTGRNVFhpenhUdkhDVGNzcFQ0VnJ2OVVsdFVjOFk1WkU5eWRBaGh6NGY5bGNobWx6MnYwUHM5UUFUbFBfMlhRMGlUa1Y1ekpZYnh3dkMwU3MtMldoMi1Ka0o5MlQ2dWxOVlRNQVZPa3ppZXE0NmtHb1Rta3VEa0EwZFkzUjFENFkxUW5xUC1hX0FQZ2FsTThTQ3FlLTFYXzZkaUJHbEtUa3RUTUtSX3JMUjJWelFwWU92aVdEc3hjR0toMWVwcTZJQmtIY1ZIcGc2RU5IM3NQLXp5WHFycmFHclE?oc=5",
+   "source": "The Hindu",
+   "published": "2026-12-02T14:56:52+00:00",
+   "summary": "State authority cannot override foreign degree equivalence certificate issued by UGC for engineering course under VTU, says Karnataka High Court The Hindu",
+   "institutions": [],
+   "matched_in": {},
+   "confidence": "sector",
+   "events": [
+    "Programmes"
+   ],
+   "first_seen": "2026-12-04T08:00:23+00:00"
   },
   {
    "title": "Telangana govt to ink MoUs for UK, NZ universities for their campuses in state at upcoming summit - The Times of India",
@@ -473,6 +533,20 @@
     "General"
    ],
    "first_seen": "2026-11-22T19:48:06+00:00"
+  },
+  {
+   "title": "UGC Fake University List 2026: Check names and locations of all 32 unrecognised institutions. Is yours on - The Economic Times",
+   "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQMFFGMTlzT2dWYWpOa2VFZlZRa3gyRVdCQUktLVNaeVJkbWRaSGF1RHppVTg3TC1QTV9HeVFiUFVldDNfWnJOVGZFanIxdjFnUk9jVjdpd2IyLXpmbkZFY29EWm1RZjZ5Umt4YWdQd0VtWXN5VllEeExQRDZxZUJxV3pjejJhU3ZIQ0xFMmxOSFpXXzRBNElIa21MT0NyNU80QlBhM1R2d09Oc0t1a0lzWlF2UzUtMHV4X3FyLVFDRmNyOGtGMDBZVm0wYmUxYlQ4alcxaDJ5aldCQld5TVBpZDBaNWFpV0Q1THlwdk1BQlhGWDNORTFLbXFXZXpuQjVuVFV0Q0FoZFQxYUExNWpSTdIBlgJBVV95cUxPaUt2c0Ytb0JTOGhaREdrMGxRMVZCeFV6UDBBWWxkMEdjZ0Q2aHVETmtZWFVHSmdLeVM2T2V6NG43bVZzb3g1OGFjZGZfZG5HakwyYnBUbzVMRVVQWWpRazg4T0M5OHFnekN3YzE1SzNyU1piWTh3bm1WU2U4bno2QXFfSU5qY2N0WjlXb0hmQnRtSm5FdnFZand1X3ljTVV1dW81UXU1VVV6bUFLWHdGb01TTlpmVmxlOUJodFcxWFJXSWItU3RtcWlET2dkem5KN0RUWXdUeVJZeEpZSV9QZWk1a244VjY0b1dOTDdodUoydk96dHRjd3lPRExHNnd4WTh6VVZnNjI2b0pXM3pLQlBGT3puUQ?oc=5",
+   "source": "The Economic Times",
+   "published": "2026-11-21T08:00:00+00:00",
+   "summary": "UGC Fake University List 2026: Check names and locations of all 32 unrecognised institutions. Is yours on The Economic Times",
+   "institutions": [],
+   "matched_in": {},
+   "confidence": "sector",
+   "events": [
+    "General"
+   ],
+   "first_seen": "2026-12-04T08:00:23+00:00"
   },
   {
    "title": "Dengue prevention drive at Karyavattom Campus - The Times of India",
