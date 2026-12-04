@@ -1,40 +1,46 @@
 {
  "UGC FHEI list": {
-  "ok": false,
-  "error": "ConnectionError: HTTPSConnectionPool(host='www.ugc.gov.in', port=443): Max retries exceeded with url: /FHEI (Caused by NewConnectionError(\"HTTPSConnection(host='www.ugc.gov.in',",
-  "at": "2026-12-04T08:00:23+00:00",
-  "last_ok": "2026-12-03T07:43:02+00:00"
+  "ok": true,
+  "items": 10,
+  "at": "2026-12-04T20:57:24+00:00",
+  "last_ok": "2026-12-04T20:57:24+00:00",
+  "secs": 1.8
  },
  "Google News RSS": {
   "ok": true,
-  "items": 141,
-  "at": "2026-12-04T08:00:23+00:00",
-  "last_ok": "2026-12-04T08:00:23+00:00",
-  "secs": 2.3
+  "items": 148,
+  "at": "2026-12-04T20:57:24+00:00",
+  "last_ok": "2026-12-04T20:57:24+00:00",
+  "secs": 3.2
+ },
+ "GDELT partial": {
+  "ok": true,
+  "warnings": "query 2 gave no data",
+  "at": "2026-12-04T20:57:24+00:00"
  },
  "GDELT": {
   "ok": true,
   "items": 8,
-  "at": "2026-12-04T08:00:23+00:00",
-  "last_ok": "2026-12-04T08:00:23+00:00",
-  "secs": 127.7
+  "at": "2026-12-04T20:57:24+00:00",
+  "last_ok": "2026-12-04T20:57:24+00:00",
+  "secs": 223.6
  },
  "Trade & gov RSS partial": {
   "ok": true,
   "failed_feeds": 2,
   "of": 4,
-  "at": "2026-12-04T08:00:23+00:00"
+  "at": "2026-12-04T20:57:24+00:00"
  },
  "Trade & gov RSS": {
   "ok": true,
   "items": 30,
-  "at": "2026-12-04T08:00:23+00:00",
-  "last_ok": "2026-12-04T08:00:23+00:00",
-  "secs": 4.7
+  "at": "2026-12-04T20:57:24+00:00",
+  "last_ok": "2026-12-04T20:57:24+00:00",
+  "secs": 4.0
  },
  "_summary": {
-  "last_run": "2026-12-04T08:00:23+00:00",
-  "raw_items": 179,
-  "new_relevant_items": 5
+  "last_run": "2026-12-04T20:57:24+00:00",
+  "raw_items": 186,
+  "new_relevant_items": 0
  }
 }
