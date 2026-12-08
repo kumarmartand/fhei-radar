@@ -1,6 +1,65 @@
 {
- "fetched": "2026-12-08T02:14:12+00:00",
+ "fetched": "2026-12-08T18:42:16+00:00",
  "items": [
+  {
+   "title": "Leicester explores a teaching campus in Hyderabad - The PIE News",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBzOFBmM2wyVjU1ZGYtWDFOTkRiemhHakQtMjE3dndmVVU3Mm15UWFvSXBHLVhUaTZIMzRGbnM1a1VJU19OR0VnQ2syMlI4NWlNQnJwYlVBYlh4d2p3R192T1RHcjRQRzVoNzJlWTVhUzE3cEdYWGZTQzlZT2JFdw?oc=5",
+   "source": "The PIE News",
+   "published": "2026-12-08T15:31:24+00:00",
+   "summary": "Leicester explores a teaching campus in Hyderabad The PIE News",
+   "institutions": [],
+   "matched_in": {},
+   "confidence": "sector",
+   "events": [
+    "General"
+   ],
+   "first_seen": "2026-12-08T18:42:16+00:00"
+  },
+  {
+   "title": "Leicester explores a teaching campus in Hyderabad",
+   "url": "https://thepienews.com/leicester-explores-a-teaching-campus-in-hyderabad/",
+   "source": "The PIE News",
+   "published": "2026-12-08T15:29:32+00:00",
+   "summary": "The University of Leicester and Apollo have announced a digital health research hub in Hyderabad, where Telangana’s government has welcomed Leicester’s interest in a teaching campus that would require formal regulatory approval. The post Leicester explores a teaching campus in Hyderabad appeared first on The PIE News .",
+   "institutions": [],
+   "matched_in": {},
+   "confidence": "sector",
+   "events": [
+    "General"
+   ],
+   "first_seen": "2026-12-08T18:42:16+00:00"
+  },
+  {
+   "title": "Telangana seeks to bring Oxford, Harvard, Cambridge and MIT campuses to Hyderabad - Hyderabad Mail",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZFdpdFJhZVpDNjRXOW0zWnJRbTBoTW1xTVg0OHJNY1c1Vld4LWhyMEQyTE5sMjU5Z1hyMnpUSVU3Ui10c3pZNElMdklBZlA5UFlLTE45TlZKY2FLVDBiNUVwSzhpZUJTNXlTeVFlN2pQekdYZVpLdnJ2QVBUNDd2c2JTM2hPb19wQ1NtUQ?oc=5",
+   "source": "Hyderabad Mail",
+   "published": "2026-12-08T11:47:42+00:00",
+   "summary": "Telangana seeks to bring Oxford, Harvard, Cambridge and MIT campuses to Hyderabad Hyderabad Mail",
+   "institutions": [],
+   "matched_in": {},
+   "confidence": "sector",
+   "events": [
+    "General"
+   ],
+   "first_seen": "2026-12-08T18:42:16+00:00"
+  },
+  {
+   "title": "Apollo Knowledge, University of Leicester plan joint venture to set up campus in Hyderabad - The Economic Times",
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOSjZPQURRdmJCOE9TT1A0YVVKQkliNXFHWXJzb0h1WGo5SjJBR1l4SEZDT2p2MXpwbjBQbVVGVTUxNm4zc3VaQWRHVkVPRHRxVXVyOE80OFpSZnVwNkZDc3BMZlBNRVNCbG9ONDV0VS1tVW16M3oxejNPUC11OU1hX0F3bFhocV9Hd1ZocGp3RTE1S0I5T3RKVmxSdzdjVHlEVkQzSm1VMXREVGJNWk9yU1AwbEhkTXA5bTdVMHk1S2NxUG5NcW54OTVJZ2YwTFRlcEJ3dnhVUVNjSHEyZG5rTTNBVU82d21OaEZUeUJR0gHuAUFVX3lxTE5KNk9BRFF2YkI4T1NPUDRhVUpCSWI1cUdZcnNvSHVYajlKMkFHWXhIRkNPanYxenBuMFBtVUZVNTE2bjNzdVpBZEdWRU9EdHFVdXI4TzQ4WlJmdXA2RkNzcExmUE1FU0Jsb040NXRVLW1VbXozejF6M09QLXU5TWFfQXdsWGhxX0d3VmhwandFMTVLQjlPdEpWbFJ3N2NUeURWRDNKbVUxdERUYk1aT3JTUDBsSGRNcDltN1UweTVLY3FQbk1xbng5NUlnZjBMVGVwQnd2eFVRU2NIcTJkbmtNM0FVTzZ3bU5oRlR5QlE?oc=5",
+   "source": "The Economic Times",
+   "published": "2026-12-08T10:15:00+00:00",
+   "summary": "Apollo Knowledge, University of Leicester plan joint venture to set up campus in Hyderabad The Economic Times",
+   "institutions": [],
+   "matched_in": {},
+   "confidence": "sector",
+   "events": [
+    "General"
+   ],
+   "possible_new_entrant": [
+    "University of Leicester"
+   ],
+   "first_seen": "2026-12-08T18:42:16+00:00"
+  },
   {
    "title": "Invest Telangana Global Summit 2026: University of Leicester, Apollo Knowledge explore Hyderabad campus; Meteorite Group eyes USD 1 billion investment - Big News Network.com",
    "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxPSmxnRUdHSTQtY2ZBajJyS0pjWDJCQTl4a2RKSVZJSE9Wclk4eWE4UjVZVEZIVEg0NmhCcmJSVWhlRDQ1eG1pOG9sNWIzbHQyWHVBUy1jUEhTR1lJMkdkLXhuM1Z2YjJfcWhtTlJwTDN6bUwwQzJwdlJmUDloZXJhd01PanMxaGh1VXdrc2tEUEtCSXl1VEJCeTlENFR2T3RqM3pVMTdqd2tSN0lmc0ZzVUloSEtOWHUtMTBoaXp1N0s1b1doNHNjQzcyekYyUU00eFZSMjMxajBsSUhIakhWMkxROFJncy00ck1rTnVhdl9MZDhBUG9HZUxORDhSMkpGRGMtcEtNYjNQSEIyY1NfMW4wbVAycWZlYWNyZEtn?oc=5",
@@ -34,6 +93,20 @@
    "first_seen": "2026-12-08T02:14:12+00:00"
   },
   {
+   "title": "Invest Telangana Global Summit 2026: University of Leicester, Apollo Knowledge explore Hyderabad campus; Meteorite Group eyes USD 1 billion investment - https://www.indiagazette.com/",
+   "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxOT1hwclZoLU5NaGwxemtIaHpOR2pmNkpKRVQyYkxKWDc1X0FhVTg3Vzc2d2JmY29FRlNLdjhkNDBpUG5HUFVkMlJ3VEFGcjVMdzA1dEZTWmpLY21pa1prLWR4d3ZpS0FsN0tzZHNBMGtIb2JmNmNhUGlDQ1B6WGE0Y3RkNHg4MVpHaWhvV1dhNko4Z0tCRVZYbl9SYkprYmpVN2gtckhwMWhaaHg4cGR4aldkM25jbXItRTFxMTF4SlJVNTJDMzVfaHl2aC1tZDNNbFlDQ25QcDFqWFZlMmNCVklyYkVNakF1b1RfcDN4WnBnbmxfSHBmdmxqTkZHVVAyd3Bxc2pILTdGX2dxRk55eEkxQjh0Tks0YXY4?oc=5",
+   "source": "https://www.indiagazette.com/",
+   "published": "2026-12-07T13:37:00+00:00",
+   "summary": "Invest Telangana Global Summit 2026: University of Leicester, Apollo Knowledge explore Hyderabad campus; Meteorite Group eyes USD 1 billion investment https://www.indiagazette.com/",
+   "institutions": [],
+   "matched_in": {},
+   "confidence": "sector",
+   "events": [
+    "General"
+   ],
+   "first_seen": "2026-12-08T18:42:16+00:00"
+  },
+  {
    "title": "Southampton Marks Landmark Graduation at India Campus - Mirage News",
    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPVUw1T1NPblZKcG1nV2dlb3liTW5YRFRoT1NRblpZVjNONXBFZUE5S0h4akVlanczTm5oVVJvLXo1TUJxUlU0RG05UEpabnFDeXNYOGR0UDdPLXI5cDgzbFpOSTJBNzcxSTNBMVM3RUdUWk1KZ3BSaWVUeFhaaks0RXRBWHh4RFVIdEE?oc=5",
    "source": "Mirage News",
@@ -60,6 +133,20 @@
     "General"
    ],
    "first_seen": "2026-12-06T20:40:31+00:00"
+  },
+  {
+   "title": "No elite school or fancy campus: University of Houston president Renu Khator reveals how her modest India - The Times of India",
+   "url": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxOdUJzOXU1SjVZQXpnWGNmM3piZGVkaERyeVVrQlZfWXJvWHZSNW9WMzNBX2pvSFFMaWVjdFhCdEJ1SFhUU09ycjljNkZlMEFRNGlGUHJldEVvbmVyLVRHbDA4QVdzUTZ5M0NqelZWdjU5WERjTkc2RHp1a3RvRlJ3ekFZMDh5U01JMFpxRVU5RFZORy1mSlNEaVc1cTlmNU12emMyUjhyYzFOeGYySXMxaXJ1SUYzUDdjakVOU09PcE1oN2ZaeFNHSFR1LUN4LVJ2MlBPZVpMdlU2VFk2NXcwMWJIZnliWjB3QXhxZzJ5VG0wWGNzemptQURoRVNvbTJFN1pCVVBicUNPQ2pLY1hxNFkyLTRjUXNZeGo4dy1KbjA3MnVPTTIwQWxZQXJ1WTc0UDVwYnNtVXVqTVFqLTlsX2l4YlpQaEJtN2thVi1nVDZFTUZIbVRPVnFIU09teDVoaG9oOG9R0gHrAkFVX3lxTFBma3FBVHRUVzVzeEs4ZURCNGY0RlJMVTlMUFZGMUpLRjNuY1hvS1VlWTF3R2doTW1kWUhlRlBCTF9ZVjRJVWRyVDM5YkZla193Sk9RSXdwOFl5cUhtcFB5elFQMkhURWJTWkxrSEtlWW5hOWJVb0p0bXF2U0xMX3Q5VHFFUmliTDhRZHpNMkNjSmhIQ1h6NVk5aDVaakpkMmRHcmZQaVZLTEZ3dGhhc0trWUxDR21sTVpmWjYzTGZLS2FBWS1PdFZXalU5MlM0WTB2SUNlamZVMUpveXBkUV9vQmtUeU9XbXdGYlBzd0s2ZS1XZVZFcTZ5Zjg0aFA0WUJtaEprWFNxSk1QV1o3cGdKQVhha3FhUUkwT3c2V2U2U2R6aWVjY2k4TGFpY2tpbmRYUV9rMGs2ZGdrVXNWUjY4MGJ2WENZVHhHY2dNLTdqY2ZCVnhfS0loZ19iVzA4amk3dlhHc0x6Q3Mzdw?oc=5",
+   "source": "The Times of India",
+   "published": "2026-12-05T12:15:00+00:00",
+   "summary": "No elite school or fancy campus: University of Houston president Renu Khator reveals how her modest India The Times of India",
+   "institutions": [],
+   "matched_in": {},
+   "confidence": "sector",
+   "events": [
+    "General"
+   ],
+   "first_seen": "2026-12-08T18:42:16+00:00"
   },
   {
    "title": "UK universities see long-term potential in India campuses, say impact matters more than enrolment - Dinamalar",
