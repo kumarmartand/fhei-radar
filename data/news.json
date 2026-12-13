@@ -1,6 +1,42 @@
 {
- "fetched": "2026-12-12T09:43:49+00:00",
+ "fetched": "2026-12-13T04:37:20+00:00",
  "items": [
+  {
+   "title": "University of Western Australia inaugurates second India campus in Chennai - ANI News",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPcWJpdmtMNHVXYWwzWkI4UkhYSzU0R0hRaGc3Skg1bi1iNmZ0Y3JlM0VwQmNRZUhUM0d1RXA0bkYyQzlqYnpCbG5GQTZ6bDhpQV9ZVThPN0h6cVRMRHFEMEF5bVY5YTJiUXFJMWNyWFRscVFoaFBEeVgyd0VRbmd5ZktUQ2ZERmhCZ0Z5a3NtSEhCMFRkNVFBM1R0SU92ZERFeFNqTHNnT2V6aUFIdnlCOWVobmJpa00zcy03TW1WUjJRUk9JMTBJ?oc=5",
+   "source": "ANI News",
+   "published": "2026-12-12T14:31:00+00:00",
+   "summary": "University of Western Australia inaugurates second India campus in Chennai ANI News",
+   "institutions": [
+    "university-of-western-australia"
+   ],
+   "matched_in": {
+    "university-of-western-australia": "headline"
+   },
+   "confidence": "high",
+   "events": [
+    "Launch / first cohort"
+   ],
+   "first_seen": "2026-12-13T04:37:20+00:00"
+  },
+  {
+   "title": "Chennai Welcomes First Foreign University Campus with UWA Inauguration - The Chenab Times",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNRENpNktrOHFMRXEyNFRXUHZsZmFYMk5vdWF6NVphVnRkYU8yb2ktS0V5b1NESHBXWWl5azlkXzVWdk9sb0NwZ0lkaXk3OUpCcnZFUWdranJNNjVrVzlBMmxNX1hkVEVaM1NiMTd3TUZRVGlpT1dGRlVZNmgzTVhXTVBUVU1uSjJUTlBJUDZaOW9kcTZnTUJ1cW5lMkNCamlDU2pWY3loc05CelRkVmc?oc=5",
+   "source": "The Chenab Times",
+   "published": "2026-12-12T08:44:10+00:00",
+   "summary": "Chennai Welcomes First Foreign University Campus with UWA Inauguration The Chenab Times",
+   "institutions": [
+    "university-of-western-australia"
+   ],
+   "matched_in": {
+    "university-of-western-australia": "headline"
+   },
+   "confidence": "high",
+   "events": [
+    "Launch / first cohort"
+   ],
+   "first_seen": "2026-12-13T04:37:20+00:00"
+  },
   {
    "title": "Suspected Fake UGC Letter and US-Branded Universities Raise Questions Over Paid Honorary Doctorates in India - Sprouts News",
    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNUzVkeGdUQ2t4NHU5RENyNDJuTkd1Y3RRRUNzeUstTy1JY2ZUVUdlOEZEVUZ0Q2oxZ0htNDVpWW1RdmZubWJQLXBJQmNyY29TUS1rQy12dTRROEJUcktXT0lWbHZzX18wNFJFV2poU2JhUVpiaGp6SGlMcUtka3c3cnBUZw?oc=5",
@@ -47,6 +83,20 @@
    ],
    "possible_new_entrant": [],
    "first_seen": "2026-12-12T09:43:49+00:00"
+  },
+  {
+   "title": "UK Degrees at Home: British University Campuses in India Could Reach 15 - Industry Odisha",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxON2FJRktEeDlEMkh1dW9PUWdaWTQ0SW5pcjVpY2ttWUxHQzctcnpNNTFFR1ZkVHRyaEp0TksxU2hBa2NYRnBlRXpnMUxaV3REMkFiTUFKcE9XcGFZUVpNcDRFWW43eUoxdXNtdUZmaF85Q3NQQktEVkluQkRJWWxQenZhNy1tQVNCSFFQeUluMXM4LW9selRVb3IySzdfaWdRVlRHaVRmTzNCN1E?oc=5",
+   "source": "Industry Odisha",
+   "published": "2026-12-12T00:00:05+00:00",
+   "summary": "UK Degrees at Home: British University Campuses in India Could Reach 15 Industry Odisha",
+   "institutions": [],
+   "matched_in": {},
+   "confidence": "sector",
+   "events": [
+    "General"
+   ],
+   "first_seen": "2026-12-13T04:37:20+00:00"
   },
   {
    "title": "University of Western Australia opens campus in Chennai - The Hindu",
@@ -329,6 +379,20 @@
     "General"
    ],
    "first_seen": "2026-12-10T23:00:09+00:00"
+  },
+  {
+   "title": "Indian students in limbo after UK cancels Buckinghamshire New University’s license; stages protest at campus - The Indian Express",
+   "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQLVdQZk13TkVsYS1OOFRFUGdnZm5kSjh4dVp2bVNRMHBmM3lBc3RWTTNaX0U1S2czODNNV19FbFZJU3hsaVV2Tm5iWTZ0ZGJpRXFQeHZ3SmdITlp4TTJ4LVEybk5JSjhsbkRyem1hZE9UVkI4YW02eW4td0U3TUJJcUx1emp5emdmUm1aUkNFdVJRVkxTcTBqazVKWG9PQU5uMno2TGo2WHJ2MVBheGI3UWwzdTM3M2IxdXhnV2Z4QjNQRzB0TXRqNGJiMjRnUW1WTHI0VWRXRDdmWnFFTzBvbUpaZzZpS0Z3RldoRTZTMmN0bFZaeTNKRDJBQmg3enE5RFdtYXlEUzNQX3NUeWdEdtIBkAJBVV95cUxQLVdQZk13TkVsYS1OOFRFUGdnZm5kSjh4dVp2bVNRMHBmM3lBc3RWTTNaX0U1S2czODNNV19FbFZJU3hsaVV2Tm5iWTZ0ZGJpRXFQeHZ3SmdITlp4TTJ4LVEybk5JSjhsbkRyem1hZE9UVkI4YW02eW4td0U3TUJJcUx1emp5emdmUm1aUkNFdVJRVkxTcTBqazVKWG9PQU5uMno2TGo2WHJ2MVBheGI3UWwzdTM3M2IxdXhnV2Z4QjNQRzB0TXRqNGJiMjRnUW1WTHI0VWRXRDdmWnFFTzBvbUpaZzZpS0Z3RldoRTZTMmN0bFZaeTNKRDJBQmg3enE5RFdtYXlEUzNQX3NUeWdEdg?oc=5",
+   "source": "The Indian Express",
+   "published": "2026-12-10T06:40:10+00:00",
+   "summary": "Indian students in limbo after UK cancels Buckinghamshire New University’s license; stages protest at campus The Indian Express",
+   "institutions": [],
+   "matched_in": {},
+   "confidence": "sector",
+   "events": [
+    "General"
+   ],
+   "first_seen": "2026-12-13T04:37:20+00:00"
   },
   {
    "title": "Waikato takes first step towards establishing campus in India - University of Waikato",
