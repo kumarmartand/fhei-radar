@@ -1,6 +1,70 @@
 {
- "fetched": "2026-12-24T06:19:12+00:00",
+ "fetched": "2026-12-24T18:53:33+00:00",
  "items": [
+  {
+   "title": "Telangana bets big on foreign campuses, rolls out policy proposing Rs 150 cr subsidy, 99-year leases - ThePrint",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPd2lSclh1SmZzbHJMNERFdkFVUGk5WkpNOUVKWk1sUVVMYVFSQy1zN252WWZKSzlBM1NyQV9nR0psTm4tMEFGS2p0bm9xSUd5M2laclJiNG9ISXFILXZCZHREeTRBTXpHRm8xVms4OVNzbndJeWp5YUhqc1h3T016QmZHekVKaEZ5V2owYTZnUEZhcDlfWUhkd2FydEZNU2I1bDZwbWFTZ0pMN2Q2cEMtUm5BZlNDVFRHN3R3VTY4R3BvQnIzeVc5VnBIWmlYUlVzY2tsYWVOSm9IR1Qz0gHiAUFVX3lxTE9ZQUNaYThLLTJjMk1mWEExMUhuSXNSMmNtci1oRUJLTmxtUEtta3B3TVRSSE95bmJoUXNhWVNUdUpVeENWRzZQR0RYaEYxODJLNGxLbV9NajJSeUY4YU13M1pmZVU1WlpDMXJna1FUZkZFVUFUTGRsYUd2b1ZwdnVtNUFrcVdsUDVoc29LOHJfUEY1RUgwcjFhbHNkQlNJYVhEOElkUkQ5bFJic3BUZWpMQjFrYWFMMnpveG5zNU5FU1A1cnp6UERPX1loVVBGS3ZiRjNCWjQ2a1JTQTZ3bk9HU1E?oc=5",
+   "source": "ThePrint",
+   "published": "2026-12-24T14:39:49+00:00",
+   "summary": "Telangana bets big on foreign campuses, rolls out policy proposing Rs 150 cr subsidy, 99-year leases ThePrint",
+   "institutions": [],
+   "matched_in": {},
+   "confidence": "sector",
+   "events": [
+    "General"
+   ],
+   "first_seen": "2026-12-24T18:53:33+00:00"
+  },
+  {
+   "title": "Letters of Approval handed over in the presence of the Union Education Minister, Shri Dharmendra Pradhan to University of Bristol, University of York and University of New South Wales to set up campuses in India - Press Information Bureau",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB3eDBJdU80cklnVS1SdGg3T2N5cnNLdk96THFSTDdxMEhJdjk2cEVhMVBURDFoQm9ZZXhfNEN5SXNmSENaVEo2MEdrNHhBZG1nY2N2eExycjJ0bmJ6MzJRbjJzMEFtX0JIdzlvZFZNam0wc2dubThRbzVhYw?oc=5",
+   "source": "Press Information Bureau",
+   "published": "2026-12-24T12:42:15+00:00",
+   "summary": "Letters of Approval handed over in the presence of the Union Education Minister, Shri Dharmendra Pradhan to University of Bristol, University of York and University of New South Wales to set up campuses in India Press Information Bureau",
+   "institutions": [
+    "university-of-york",
+    "university-of-bristol",
+    "university-of-new-south-wales"
+   ],
+   "matched_in": {
+    "university-of-york": "headline",
+    "university-of-bristol": "headline",
+    "university-of-new-south-wales": "headline"
+   },
+   "confidence": "high",
+   "events": [
+    "General"
+   ],
+   "first_seen": "2026-12-24T18:53:33+00:00"
+  },
+  {
+   "title": "India Emerges as a New Education Hub for Foreign Universities, 13 Institutions Now Operating Campuses in the Country - Entrepreneur India",
+   "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOWDd3eWc4Ymk5dXhsdm1DbnptUDBmdXN0UGVvOEJRak5RN0RXOVBHZ0huSDFjS01KZkhtTU5pS3ExeDVmem9fcHRBOGYxUWVvVl9XN0RoTVBwVlI3MEhNeUVlMzlncUNuRGI2M255a2VCcnlLdVlrTFpmQ2hFX1RCekN6TVVmS2tMcDZWQ29NQUQ1WFZXZjBTM1FCVXRUMzdPTHpONUZWaHZFRng5ZFVOQ3hCTUg2aGI1bnliellEMF9aZ0U2YTFKVm0yc3VaNWloa3VmYUYwWXpsQWhwWTJrQkh6bU9Jc3NCUlpwY0dBSDR4RV9Ic3o1Y1E0Ums?oc=5",
+   "source": "Entrepreneur India",
+   "published": "2026-12-24T12:01:25+00:00",
+   "summary": "India Emerges as a New Education Hub for Foreign Universities, 13 Institutions Now Operating Campuses in the Country Entrepreneur India",
+   "institutions": [],
+   "matched_in": {},
+   "confidence": "sector",
+   "events": [
+    "General"
+   ],
+   "first_seen": "2026-12-24T18:53:33+00:00"
+  },
+  {
+   "title": "UGC Approves 21 Proposals For Foreign Universities To Establish Campuses In India - Bold News",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQanBKYTVENVdzUjA2VXVqbV9teUs0SER3THhneGxmTlBoN1MtNUtkSGVMZTNha0oxTU5ENi1PWk9ydlM5RTlSMU5GV2xQaFR0S2V1amRhQWFDa3ZfQmtrbE5tNUJYaC1IMWhYNXZ0YzVyWUVzbXZRTjlxSXgxSjRfZExXWmY4UWNudnk1QVFBTHNyYUlCQWVadWduWGQ2dlBWdnU5VTRCdkpDZFkzM2c?oc=5",
+   "source": "Bold News",
+   "published": "2026-12-24T06:13:42+00:00",
+   "summary": "UGC Approves 21 Proposals For Foreign Universities To Establish Campuses In India Bold News",
+   "institutions": [],
+   "matched_in": {},
+   "confidence": "sector",
+   "events": [
+    "General"
+   ],
+   "first_seen": "2026-12-24T18:53:33+00:00"
+  },
   {
    "title": "Mumbai, Chennai — and beyond? UWA’s India play",
    "url": "https://thepienews.com/mumbai-chennai-and-beyond-uwas-india-play/",
@@ -102,6 +166,20 @@
     "General"
    ],
    "first_seen": "2026-12-23T23:11:05+00:00"
+  },
+  {
+   "title": "21 letters of intent issued to foreign universities for setting up campuses in India: RS told - Press Trust of India",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNQkhUQUhoeUVNVUxkT3I1MlRKd1JBQldLNWRfU2hwN0xEMVFhSERKTG1lcWYwbXg1Vi1WdnZEMVkxZ3VTZFdpYlJOQ2hKb255UHJfOXlTbEY4OUxOSWpydk5wbE1COWQ0VEdHUXlDZk03elhYSE9qRUhqeTVXZ3VOT0w0enBYN1BwdGFMaVIzNlRTdU1FZWh1aDA2R0drUG5CdTRQSzhYTlpLVXQyYU5SeUctWEVpUzBGV2lkZWZOZG1UY2VFS1FSMWNxcjFsNGxJN2VCX2FB?oc=5",
+   "source": "Press Trust of India",
+   "published": "2026-12-23T14:54:11+00:00",
+   "summary": "21 letters of intent issued to foreign universities for setting up campuses in India: RS told Press Trust of India",
+   "institutions": [],
+   "matched_in": {},
+   "confidence": "sector",
+   "events": [
+    "General"
+   ],
+   "first_seen": "2026-12-24T18:53:33+00:00"
   },
   {
    "title": "Want a foreign degree without studying abroad? 21 foreign universities plan India campuses - EdexLive",
