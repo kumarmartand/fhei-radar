@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-26T06:08:37+00:00",
+ "fetched": "2026-12-26T13:22:43+00:00",
  "items": [
   {
    "title": "Foreign universities step up India campus openings - Financial Times",
@@ -236,6 +236,20 @@
     "General"
    ],
    "first_seen": "2026-12-23T13:58:51+00:00"
+  },
+  {
+   "title": "Two UK universities plan Gurugram campuses with courses in AI, finance and management - The Economic Times",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOV3VhMTExenl6ZlpDRU5YcTRYNi1KaDROVC13OTdiUWVqUy1ScWw1QWpuUUlETm9wb0IzVktOV1FSbkhzYm95Y3RLU0ZTRlRQbDhmU1dMOXdTMkQ3eXZwemotTS04X1B0MzJKa1FFVm9OWTZ2dUdMWWgyRXpNMEVZVGZSRlU5b1phNkxZMEFIVnRndzhkdWszUmo0ZWVVU2lmd1FMM0JjbWdHbElrQTA2WVVNZl9jUEdCZXBnaFhQVXlOa3h1aHJqam52X3E2Q3BYY0RvcENNakdxazRQd1RXd2Zn0gHnAUFVX3lxTE5HUXd3bklkYmdZYUZBenFORXYzRmZmWkhyZ1EyRVBLVGVqOG16MXZ5TnhodEpMc0NUa0JZQ0sxbTRNaGoyWXl6NkI1ZFBydmVIX19qVlFNNGEwN29aQ2JJbVphTjFxR1lUQ2llQUlGYTNJdTBqcy1KdVBFZmZQWVRFSlJkRWJIUFEzSy1SSmpfYmNDbkExYmJrY1RpTjFkaFk2S3RSQXg1TFJtZ0FZXzI2QUlPSy1yT2NFS3BxZHBEbUkzVUZKMGkxZThaX2ozN1pnUTFDMGZSUEFSdWhLT00xbG1fZ0E3RQ?oc=5",
+   "source": "The Economic Times",
+   "published": "2026-12-23T08:00:00+00:00",
+   "summary": "Two UK universities plan Gurugram campuses with courses in AI, finance and management The Economic Times",
+   "institutions": [],
+   "matched_in": {},
+   "confidence": "sector",
+   "events": [
+    "Programmes"
+   ],
+   "first_seen": "2026-12-26T13:22:43+00:00"
   },
   {
    "title": "Exeter University to Open Gurugram Campus in August 2027 - TechnoSports Media Group",
